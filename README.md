@@ -1,28 +1,28 @@
 # Awesome SEO Skills
 
-A curated directory of AI agent skills for SEO practitioners. [فارسی](#فارسی)
+A curated directory of AI agent skills for SEO practitioners that require no paid SEO service or API subscription. [فارسی](#فارسی)
 
-## Candidate collections
+## Skills
 
-These are starting points for review, not tested recommendations. Free source access does not imply free API usage.
-
-| Collection | Source | Review status |
-|---|---|---|
-| Semrush | [Repository](https://github.com/semrush/skills) | Pending |
-| SE Ranking | [Repository](https://github.com/seranking/seo-skills) | Pending |
-| Ubersuggest | [Repository](https://github.com/ubersuggest/seo-skills) | Pending |
-| Ahrefs | [Repository](https://github.com/ahrefs/ahrefs-api-skills) | Pending |
+No verified entries yet.
 
 ## Categories
 
 Technical SEO, internal linking, keyword research, competitor analysis, traffic diagnostics, structured data, and original skills.
 
-Each reviewed entry will document upstream source, license, installation, Codex/Claude compatibility, dependencies, costs, and test results. Third-party code will not be copied without a compatible license.
+## Inclusion criteria
+
+- No mandatory paid SEO service or API.
+- Documented license and upstream source.
+- Installation instructions and verified compatibility with Codex or Claude.
+- Practical test results and transparent dependencies.
+
+AI agent subscription or model usage costs are separate. Third-party code will not be copied without a compatible license.
 
 ## فارسی
 
-مجموعه‌ای از اسکیل‌های هوش مصنوعی برای متخصصان سئو. منابع بالا نامزد بررسی هستند و هنوز تست نشده‌اند. رایگان بودن فایل اسکیل لزوماً به معنی رایگان بودن سرویس یا API نیست.
+مجموعه اسکیل‌های کاربردی سئو بدون نیاز به اشتراک یا API پولی ابزارهای سئو. هنوز هیچ اسکیل تأییدشده‌ای ثبت نشده است.
 
 دسته‌ها: سئوی تکنیکال، لینک‌سازی داخلی، تحقیق کلمات کلیدی، تحلیل رقبا، تشخیص افت ترافیک، اسکیما و اسکیل‌های اختصاصی.
 
-برای هر اسکیل، منبع اصلی، مجوز، روش نصب، سازگاری با Codex و Claude، هزینه‌ها و نتیجه تست ثبت خواهد شد.
+برای هر اسکیل، منبع اصلی، مجوز، راهنمای نصب، سازگاری با Codex یا Claude، وابستگی‌ها و نتیجه تست ثبت خواهد شد. هزینه احتمالی خود مدل هوش مصنوعی جداست.
