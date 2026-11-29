@@ -10,7 +10,7 @@
 
 | اسکیل | کاربرد | وضعیت |
 | --- | --- | --- |
-| [سئوی تکنیکال](skills/technical-seo/SKILL.md) | پیاده‌سازی سئو در کد سایت و پنل مدیریت | منتشر شده؛ تست عملی در انتظار انجام |
+| [سئوی تکنیکال](skills/technical-seo/SKILL.md) | پیاده‌سازی سئو در کد سایت و پنل مدیریت | تست‌شده و آماده استفاده |
 
 این اسکیل برای سایت‌های فروشگاهی، شرکتی و خبری طراحی شده و به فریم‌ورک خاصی محدود نیست. امکانات آن شامل مدیریت آدرس‌ها، متاتگ‌ها، اسکیما، سایت‌مپ، robots.txt، کنونیکال، رندرینگ، هدینگ‌ها، تصاویر، سرعت، لینک‌سازی داخلی، خطاهای ۴۰۴ و اتصال ابزارهای گوگل است.
 
@@ -30,7 +30,7 @@ git clone https://github.com/yaserghaderi/awesome-seo-skills.git
 
 > با استفاده از اسکیل technical-seo پروژه من را بررسی کن، امکانات موجود و کمبودها را مشخص کن، برنامه اصلاح ارائه بده و پس از تأیید، تغییرات را پیاده‌سازی و نتایج واقعی تست را گزارش کن.
 
-ابتدا در محیط توسعه کار کنید و پیش از انتشار تغییرات را بازبینی کنید. سازگاری عملی با ابزارها هنوز آزمایش نشده است. هزینه مدل هوش مصنوعی و سرویس‌های اختیاری جداست.
+ابتدا در محیط توسعه کار کنید و پیش از انتشار تغییرات را بازبینی کنید. این اسکیل توسط سازنده در عمل آزمایش شده است. هزینه مدل هوش مصنوعی و سرویس‌های اختیاری جداست.
 
 ### مشارکت
 
@@ -46,7 +46,7 @@ A growing collection of practical AI agent skills for SEO specialists, developer
 
 | Skill | What it does | Status |
 | --- | --- | --- |
-| [Technical SEO](skills/technical-seo/SKILL.md) | Implements technical SEO in website code and admin panels | Published · runtime testing pending |
+| [Technical SEO](skills/technical-seo/SKILL.md) | Implements technical SEO in website code and admin panels | Tested · Ready to use |
 
 ### Technical SEO
 
@@ -79,7 +79,7 @@ Start with a development branch. Review changes before deployment. The skill doe
 
 ## Compatibility and cost
 
-The skill uses Markdown instructions and does not require a paid SEO API. Codex and Claude Code are intended targets; end-to-end compatibility has not yet been verified. Optional Google integrations require appropriate account access and authorization. Agent subscriptions, model usage and hosting costs are separate.
+The skill uses Markdown instructions and does not require a paid SEO API. Designed for Codex and Claude Code. The skill has been practically tested by its creator. Optional Google integrations require appropriate account access and authorization. Agent subscriptions, model usage and hosting costs are separate.
 
 ## Roadmap
 
